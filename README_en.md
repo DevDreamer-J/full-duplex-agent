@@ -248,3 +248,7 @@ assistant:现在的时间是2026年12月10日17时36分37秒。
 - **New window is Windows-only**: `CREATE_NEW_CONSOLE` is guarded with `getattr`; on other platforms nothing pops up and output stays in the current terminal.
 - **The viewer window can be closed at any time**: `emit()` detects the broken pipe and opens a fresh window; if two consecutive dispatches fail the block is dropped, so a display problem can never take the agent thread down with it.
 - **Context window is fixed at 8k**: `options.num_ctx = 8192`; long conversations need tuning it or trimming history yourself.
+
+## License
+
+Released under the [MIT License](./LICENSE) — free to study, modify and redistribute.

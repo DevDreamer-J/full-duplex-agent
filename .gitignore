@@ -1,0 +1,17 @@
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+
+# 临时验证脚本与采集输出（本项目调试约定）
+_t_*.py
+_sample*.txt
+
+# 虚拟环境
+.venv/
+venv/
+
+# 编辑器与系统
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
